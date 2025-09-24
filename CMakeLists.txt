@@ -65,7 +65,7 @@ set(HEADERS
     include/libcamera_app_options.hpp
 )
 
-add_library(liblccv ${SOURCES} ${HEADERS})
+add_library(liblccv STATIC ${SOURCES} ${HEADERS})
 target_include_directories(liblccv
         PUBLIC
         include
